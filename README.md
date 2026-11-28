@@ -80,16 +80,12 @@ python -m pytest -q
 
 ## Demo footage and credits
 
-<<<<<<< HEAD
 The source footage for the demo is from [SoccerTrack v2](https://github.com/AtomScott/SoccerTrack-v2), match 117092, second half.
-=======
-## Demo
-
->>>>>>> 9902dfdeab280042201334b756f2e93d47b761ea
 
 - [Original video](https://huggingface.co/datasets/atomscott/soccertrack-v2/blob/main/videos/117092/117092_panorama_2nd_half.mp4)
-- Credit: SoccerTrack v2 dataset authors and contributors.
-- Dataset license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([dataset license notice](https://github.com/AtomScott/SoccerTrack-v2/blob/main/LICENSE-DATA)).
-- Modifications: player tracking, segmentation, visual highlighting and trajectory overlays.
+- **Credit:** SoccerTrack v2 dataset authors and contributors.
+- **Dataset license:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([dataset license notice](https://github.com/AtomScott/SoccerTrack-v2/blob/main/LICENSE-DATA)).
+- **Modifications:** Player tracking, segmentation, visual highlighting, and trajectory overlays.
 
-The footage retains its original license. The project uses OpenCV, PyTorch and Ultralytics SAM; their respective licensing terms apply separately.
+The footage retains its original license. The project uses OpenCV, PyTorch, and Ultralytics SAM; their respective licensing terms apply separately.
+
